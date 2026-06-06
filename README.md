@@ -25,4 +25,4 @@ Nếu bạn không chạy được file `.bat`, bạn có thể dùng 2 file `.r
 📌 Nguồn & Ý tưởng
 
     Nội dung và ý tưởng được tham khảo, tổng hợp từ QuangHuyBlog:
-    Cách vô hiệu hóa bàn phím laptop đơn giản
+    [Cách vô hiệu hóa bàn phím laptop đơn giản](https://quanghuypc.blogspot.com/2025/11/cach-vo-hieu-hoa-ban-phim-laptop-don-gian.html)
